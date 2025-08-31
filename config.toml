@@ -1,0 +1,10 @@
+# Example config (optional)
+# Supply path to this file when running the app:
+#   cargo run -p app -- config/config.toml
+
+[telegram]
+token = "8430782450:AAHclv2mhXhcHxBI2D_W3YzS83NXGif-Qds"
+chat_id = "1647366426"
+
+[network]
+rpc_url = "https://api.mainnet-beta.solana.com"
